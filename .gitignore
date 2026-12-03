@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+p1_rx.bin
+p1_tx.bin
+p2_rx.bin
+p2_tx.bin
+.venv/
+venv/
+.idea/
+.vscode/
